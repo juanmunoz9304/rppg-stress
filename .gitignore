@@ -1,0 +1,64 @@
+# Entornos virtuales de Python
+.venv/
+venv/
+env/
+ENV/
+
+# Caché y compilados de Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+
+# Jupyter Notebook / Google Colab checkpoints
+.ipynb_checkpoints/
+
+# Datos crudos, videos y tensores procesados (van en Google Drive, no en GitHub)
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+*.avi
+*.mp4
+*.mkv
+*.mov
+*.npy
+*.npz
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+*.parquet
+
+# Señales fisiológicas y tablas pesadas (deja pasar solo metadata.csv si lo usas)
+*.csv
+!configs/metadata.csv
+
+# Pesos y checkpoints de modelos entrenados (PyTorch)
+*.pt
+*.pth
+*.ckpt
+*.onnx
+checkpoints/
+runs/
+logs/
+wandb/
+
+# Archivos de entorno y credenciales
+.env
+.env.*
+credentials.json
+token.json
+
+# IDEs y sistemas operativos (Linux / Windows / macOS)
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+desktop.ini
