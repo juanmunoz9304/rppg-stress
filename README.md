@@ -1,5 +1,11 @@
 #### Readme provisional
 
+
+#### Autores:
+
+Juan Sebastian Muñoz
+Juan David Salazar
+
 ---
 Para instalar:
 
